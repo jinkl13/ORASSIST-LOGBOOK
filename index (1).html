@@ -274,7 +274,7 @@ input[type=datetime-local]{border:1px solid var(--line);background:var(--bg);bor
       else idbPut();};
   }catch(e){}})}
   try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){}
-  var SCRIPT_URL='',APIK='logbook-key',synced={},syncTm=null;
+  var SCRIPT_URL='https://script.google.com/macros/s/AKfycbz_xMtRhHw7k8iqNgwLmGJg4yDsKFetsIf4RCoT9P2_WqE7S1kRiAHLuC2UF6_ermVB/exec',APIK='logbook-key',synced={},syncTm=null;
   function setSync(t){var e=$('syncst'),s2=$('synctxt');if(e)e.textContent=t;if(s2)s2.textContent=t.toUpperCase().slice(0,14)}
   function sig(r){return JSON.stringify([r.date,r.name,r.phone,r.call,r.msg,r.voice,r.note,r.info,r.cres,r.tags,r.cb])}
   function api(method,body){
